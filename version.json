@@ -1,10 +1,10 @@
 {
-  "version": "0.9.79",
-  "releasedAt": "2026-11-27",
+  "version": "1.0.0",
+  "releasedAt": "2026-11-30",
   "url": "https://github.com/jazx463684061/b-music-up/releases",
   "lanzou": {
-    "url": "https://wwbdj.lanzoul.com/ihzaX4hgncdg",
+    "url": "https://wwbdj.lanzoul.com/iMs9p4hws8ni",
     "code": "bmusic"
   },
-  "notes": "搜索不再被旧请求盖掉、榜单时长正常、换歌不串位置。"
+  "notes": "第一个正式版。0.9 阶段的已知问题全部收口：播到一半卡住会自己回落到低画质继续播，登录、备份、更新提示都已稳定。"
 }
